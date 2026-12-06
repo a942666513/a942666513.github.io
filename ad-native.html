@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- adst native banner -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="origin" />
+  <title>adst native banner</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .native-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .native-fallback {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 12px;
+      pointer-events: none;
+    }
+    .native-slot {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="native-stage">
+    <div class="native-fallback" id="native-status">正在加载推荐内容…</div>
+    <div class="native-slot">
+      <script
+        async
+        fetchpriority="high"
+        data-cfasync="false"
+        src="https://bancadeltempoidea.org/21/5ea28f0067222c18ee4d37bd9bbdd69d"
+        onerror="document.getElementById('native-status').textContent = '暂无推荐内容';"
+      ></script>
+      <div id="container-5ea28f0067222c18ee4d37bd9bbdd69d"></div>
+    </div>
+  </div>
+</body>
+</html>
